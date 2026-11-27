@@ -1,0 +1,839 @@
+<!doctype html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Auberge Pyramides Bab Boudir</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Gîte et auberge au cœur du parc national de Tazekka, à Bab Boudir (Taza, Maroc). Chambres propres et chauffées, dîner maison, Wi-Fi et parking gratuits. Réservation par WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Instrument+Sans:wght@400;500;600&family=Reem+Kufi:wght@500;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap">
+<style>
+/* Layout: a cedar-ridge hero drawn on canvas, then alternating mist / forest bands; single column on phones. */
+:root {
+  --mist: #eef2ee;
+  --paper: #f8faf7;
+  --cedar: #1e3a2f;
+  --moss: #4d6b58;
+  --ink: #17231d;
+  --muted: #56645b;
+  --ochre: #b8741f;
+  --ochre-ink: #ffffff;
+  --line: #d3ddd5;
+  --sky-top: #a9c3cf;
+  --sky-low: #e8ece4;
+  --ridge-far: #9fb3ab;
+  --ridge-mid: #6f8b7d;
+  --ridge-near: #3d5c4c;
+  --ridge-front: #1e3a2f;
+  --sun: #f3dfb0;
+  --hero-ink: #0f1d17;
+  --font-display: "Young Serif", Georgia, "Times New Roman", serif;
+  --font-body: "Instrument Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --step--1: .875rem;
+  --step-0: 1rem;
+  --step-1: 1.25rem;
+  --step-2: 1.6rem;
+  --step-3: clamp(1.9rem, 4vw, 2.6rem);
+  --step-4: clamp(2.3rem, 6vw, 4rem);
+  --radius: 14px;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --mist: #101914; --paper: #16211b; --cedar: #cfe0d4; --moss: #9db8a6; --ink: #e6ede8; --muted: #a3b2a8;
+    --ochre: #e0a04b; --ochre-ink: #1a1206; --line: #2a3a31;
+    --sky-top: #0b1622; --sky-low: #22323a; --ridge-far: #26363a; --ridge-mid: #1c2b27; --ridge-near: #14211c; --ridge-front: #0d1712;
+    --sun: #e9e4cf; --hero-ink: #eef3ef; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --mist: #101914; --paper: #16211b; --cedar: #cfe0d4; --moss: #9db8a6; --ink: #e6ede8; --muted: #a3b2a8;
+  --ochre: #e0a04b; --ochre-ink: #1a1206; --line: #2a3a31;
+  --sky-top: #0b1622; --sky-low: #22323a; --ridge-far: #26363a; --ridge-mid: #1c2b27; --ridge-near: #14211c; --ridge-front: #0d1712;
+  --sun: #e9e4cf; --hero-ink: #eef3ef; color-scheme: dark;
+}
+html[lang="ar"] {
+  --font-display: "Reem Kufi", "IBM Plex Sans Arabic", Tahoma, sans-serif;
+  --font-body: "IBM Plex Sans Arabic", Tahoma, "Segoe UI", sans-serif;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body {
+  margin: 0; background: var(--mist); color: var(--ink);
+  font-family: var(--font-body); font-size: var(--step-0); line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+body::before {
+  content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 30; background: var(--paper);
+}
+img { max-width: 100%; }
+a { color: inherit; }
+:focus-visible { outline: 3px solid var(--ochre); outline-offset: 2px; border-radius: 4px; }
+h1, h2, h3 { font-family: var(--font-display); font-weight: 500; line-height: 1.15; text-wrap: balance; margin: 0; }
+html[lang="ar"] h1, html[lang="ar"] h2, html[lang="ar"] h3 { font-weight: 700; line-height: 1.35; }
+p { margin: 0; }
+.wrap {
+  width: 100%; max-width: 1120px; margin-inline: auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+.kicker {
+  font-size: var(--step--1); font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--moss);
+}
+html[lang="ar"] .kicker { letter-spacing: 0; text-transform: none; font-size: var(--step-0); }
+
+/* Header */
+.top {
+  position: sticky; top: env(safe-area-inset-top, 0px); z-index: 20;
+  background: color-mix(in srgb, var(--paper) 92%, transparent);
+  backdrop-filter: blur(8px); border-bottom: 1px solid var(--line);
+}
+.top .wrap { display: flex; align-items: center; gap: 16px; min-height: 64px; }
+.brand { display: flex; align-items: center; gap: 10px; text-decoration: none; margin-inline-end: auto; }
+.brand svg { flex: none; }
+.brand b { font-family: var(--font-display); font-weight: 500; font-size: 1.15rem; display: block; line-height: 1.1; color: var(--cedar); }
+.brand small { display: block; font-size: .75rem; color: var(--muted); letter-spacing: .06em; }
+.nav { display: flex; gap: 20px; }
+.nav a { text-decoration: none; font-weight: 500; font-size: .95rem; color: var(--muted); }
+.nav a:hover { color: var(--ink); }
+.langs { display: flex; border: 1px solid var(--line); border-radius: 999px; padding: 3px; gap: 2px; }
+.langs button {
+  font: 600 .8rem var(--font-body); border: 0; background: none; color: var(--muted);
+  padding: 6px 10px; border-radius: 999px; cursor: pointer; min-width: 38px;
+}
+.langs button[lang="ar"] { font-family: "IBM Plex Sans Arabic", Tahoma, sans-serif; font-size: .9rem; padding-block: 3px; }
+.langs button[aria-pressed="true"] { background: var(--cedar); color: var(--paper); }
+@media (max-width: 900px) { .nav { display: none; } }
+
+/* Buttons */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  font: 600 1rem var(--font-body); text-decoration: none; cursor: pointer;
+  padding: 13px 22px; border-radius: 999px; border: 1.5px solid transparent;
+  transition: transform .15s ease, background-color .15s ease;
+}
+.btn:hover { transform: translateY(-1px); }
+.btn-primary { background: var(--ochre); color: var(--ochre-ink); }
+.btn-ghost { border-color: currentColor; color: var(--hero-ink); background: color-mix(in srgb, var(--paper) 35%, transparent); }
+.btn svg { width: 18px; height: 18px; flex: none; }
+
+/* Hero */
+.hero { position: relative; overflow: hidden; background: var(--sky-low); isolation: isolate; }
+.hero canvas { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -1; display: block; }
+.hero .wrap { padding-block: clamp(56px, 9vw, 112px) clamp(150px, 22vw, 240px); }
+.hero-copy { max-width: 36rem; color: var(--hero-ink); display: grid; gap: 18px; }
+.hero .kicker { color: var(--hero-ink); opacity: .8; }
+.hero h1 { font-size: var(--step-4); }
+.hero p.lead { font-size: var(--step-1); max-width: 32rem; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 6px; }
+.rating {
+  display: inline-flex; align-items: center; gap: 10px; width: fit-content;
+  background: var(--paper); color: var(--ink); border-radius: 999px; padding: 6px 14px 6px 8px;
+  font-size: .9rem; font-weight: 500; box-shadow: 0 1px 2px rgb(0 0 0 / .08);
+}
+html[dir="rtl"] .rating { padding: 6px 8px 6px 14px; }
+.rating .score { background: var(--cedar); color: var(--paper); border-radius: 999px; padding: 2px 10px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.stars { color: var(--ochre); letter-spacing: 1px; }
+.coords {
+  position: absolute; inset-inline-end: max(16px, env(safe-area-inset-right, 0px)); bottom: 18px;
+  font-size: .78rem; letter-spacing: .08em; color: #e7efe9; opacity: .85; font-variant-numeric: tabular-nums; direction: ltr;
+}
+
+/* Sections */
+section { scroll-margin-top: 72px; }
+.band { padding-block: clamp(64px, 9vw, 112px); }
+.band-paper { background: var(--paper); }
+.band-forest { background: var(--cedar); color: var(--paper); }
+.band-forest .kicker { color: color-mix(in srgb, var(--paper) 70%, var(--cedar)); }
+.sec-head { display: grid; gap: 12px; max-width: 42rem; margin-bottom: clamp(32px, 5vw, 52px); }
+.sec-head h2 { font-size: var(--step-3); }
+.sec-head p { color: var(--muted); font-size: 1.075rem; }
+.band-forest .sec-head p { color: color-mix(in srgb, var(--paper) 78%, var(--cedar)); }
+
+/* About */
+.about { display: grid; grid-template-columns: 1.1fr 1fr; gap: clamp(32px, 6vw, 80px); align-items: start; }
+.about > * { min-width: 0; }
+.about .prose { display: grid; gap: 16px; font-size: 1.075rem; max-width: 34rem; }
+.host {
+  display: flex; gap: 14px; align-items: center; margin-top: 8px; padding-top: 20px; border-top: 1px solid var(--line);
+}
+.host .mono {
+  width: 52px; height: 52px; border-radius: 50%; background: var(--cedar); color: var(--paper);
+  display: grid; place-items: center; font-family: var(--font-display); font-size: 1.4rem; flex: none;
+}
+.host b { display: block; }
+.host span { color: var(--muted); font-size: .92rem; }
+.features { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 0; border-top: 1px solid var(--line); }
+.features li { display: flex; gap: 12px; padding: 16px 4px; border-bottom: 1px solid var(--line); align-items: flex-start; }
+.features li:nth-child(odd) { padding-inline-end: 16px; }
+.features svg { width: 22px; height: 22px; flex: none; color: var(--ochre); margin-top: 2px; }
+.features b { display: block; font-weight: 600; }
+.features span { color: var(--muted); font-size: .9rem; line-height: 1.45; display: block; }
+@media (max-width: 860px) { .about { grid-template-columns: 1fr; } }
+@media (max-width: 480px) { .features { grid-template-columns: 1fr; } .features li:nth-child(odd) { padding-inline-end: 4px; } }
+
+/* Stay */
+.stay { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.stay article {
+  background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 26px; display: grid; gap: 10px; align-content: start;
+}
+.stay .tag { font-size: .8rem; font-weight: 600; color: var(--moss); letter-spacing: .06em; text-transform: uppercase; }
+html[lang="ar"] .stay .tag { text-transform: none; letter-spacing: 0; font-size: .9rem; }
+.stay h3 { font-size: var(--step-2); color: var(--cedar); }
+.stay p { color: var(--muted); }
+.season {
+  margin-top: 20px; display: grid; grid-template-columns: auto 1fr; gap: 18px; align-items: center;
+  background: var(--paper); border: 1px dashed var(--moss); border-radius: var(--radius); padding: 20px 24px;
+}
+.season svg { width: 40px; height: 40px; color: var(--moss); }
+.season b { display: block; font-family: var(--font-display); font-weight: 500; font-size: 1.15rem; color: var(--cedar); }
+.season p { color: var(--muted); }
+@media (max-width: 860px) { .stay { grid-template-columns: 1fr; } }
+
+/* Around */
+.around { display: grid; grid-template-columns: 1fr 1.2fr; gap: clamp(32px, 6vw, 72px); align-items: start; }
+.around > * { min-width: 0; }
+.trail { list-style: none; margin: 0; padding: 0; display: grid; }
+.trail li {
+  display: grid; grid-template-columns: 1fr auto; gap: 4px 16px; padding: 18px 0;
+  border-bottom: 1px solid color-mix(in srgb, var(--paper) 18%, var(--cedar));
+}
+.trail li:first-child { border-top: 1px solid color-mix(in srgb, var(--paper) 18%, var(--cedar)); }
+.trail b { font-family: var(--font-display); font-weight: 500; font-size: 1.2rem; }
+.trail span { color: color-mix(in srgb, var(--paper) 72%, var(--cedar)); font-size: .92rem; grid-column: 1; }
+.trail time {
+  grid-column: 2; grid-row: 1 / span 2; align-self: center; font-variant-numeric: tabular-nums;
+  font-weight: 600; background: color-mix(in srgb, var(--paper) 12%, var(--cedar)); padding: 6px 12px; border-radius: 999px;
+  white-space: nowrap; font-size: .9rem;
+}
+.altitude { display: grid; gap: 14px; }
+.altitude .big { font-family: var(--font-display); font-size: clamp(3rem, 9vw, 5.5rem); line-height: 1; direction: ltr; text-align: start; }
+html[dir="rtl"] .altitude .big { text-align: end; }
+.altitude p { color: color-mix(in srgb, var(--paper) 78%, var(--cedar)); max-width: 26rem; }
+@media (max-width: 860px) { .around { grid-template-columns: 1fr; } }
+
+/* Reviews */
+.reviews { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+.reviews figure {
+  margin: 0; background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 26px; display: grid; gap: 14px; align-content: space-between;
+}
+.reviews blockquote { margin: 0; font-size: 1.05rem; }
+.reviews figcaption { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; font-size: .88rem; color: var(--muted); }
+.reviews .stars { font-size: .95rem; }
+.review-source { margin-top: 18px; font-size: .9rem; color: var(--muted); }
+@media (max-width: 760px) { .reviews { grid-template-columns: 1fr; } }
+
+/* Booking */
+.book { display: grid; grid-template-columns: 1fr 1.1fr; gap: clamp(32px, 6vw, 72px); align-items: start; }
+.book > * { min-width: 0; }
+.contact-list { list-style: none; margin: 24px 0 0; padding: 0; display: grid; gap: 18px; }
+.contact-list li { display: grid; gap: 4px; }
+.contact-list .lbl { font-size: .8rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--moss); }
+html[lang="ar"] .contact-list .lbl { letter-spacing: 0; text-transform: none; font-size: .9rem; }
+.contact-list .val { font-size: 1.1rem; display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.phone { font-variant-numeric: tabular-nums; direction: ltr; unicode-bidi: isolate; font-weight: 600; user-select: all; }
+.chip-btn {
+  font: 600 .8rem var(--font-body); border: 1px solid var(--line); background: var(--mist); color: var(--ink);
+  border-radius: 999px; padding: 5px 12px; cursor: pointer;
+}
+.text-link { color: var(--cedar); font-weight: 600; text-underline-offset: 3px; }
+form.card {
+  background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: clamp(20px, 4vw, 32px); display: grid; gap: 16px;
+}
+.row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.row > * { min-width: 0; }
+label { display: grid; gap: 6px; font-weight: 500; font-size: .92rem; }
+input, select, textarea {
+  font: inherit; font-size: 1rem; color: var(--ink); background: var(--mist);
+  border: 1px solid var(--line); border-radius: 10px; padding: 11px 12px; width: 100%;
+}
+input:focus, select:focus, textarea:focus { outline: 2px solid var(--ochre); outline-offset: 0; border-color: transparent; }
+textarea { resize: vertical; min-height: 90px; }
+.form-note { font-size: .85rem; color: var(--muted); }
+.form-error { color: #b3261e; font-size: .9rem; font-weight: 500; }
+:root[data-theme="dark"] .form-error { color: #ffb4ab; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .form-error { color: #ffb4ab; } }
+@media (max-width: 860px) { .book { grid-template-columns: 1fr; } }
+@media (max-width: 420px) { .row { grid-template-columns: 1fr; } }
+
+/* Footer */
+footer { background: var(--ridge-front); color: #dfe8e2; padding-block: 36px; font-size: .9rem; }
+footer .wrap { display: flex; flex-wrap: wrap; gap: 12px 24px; justify-content: space-between; align-items: center; }
+footer a { color: #dfe8e2; }
+
+/* Floating WhatsApp (phones) */
+.fab {
+  position: fixed; z-index: 25; bottom: calc(16px + env(safe-area-inset-bottom, 0px));
+  inset-inline-end: max(16px, env(safe-area-inset-right, 0px));
+  width: 56px; height: 56px; border-radius: 50%; background: #1f9d55; color: #fff;
+  display: none; place-items: center; box-shadow: 0 6px 18px rgb(0 0 0 / .25);
+}
+.fab svg { width: 28px; height: 28px; }
+@media (max-width: 700px) { .fab { display: grid; } }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Auberge Pyramides Bab Boudir">
+      <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="9" fill="var(--cedar)"/><path d="M5 26 L13 12 L18 20 L22 14 L29 26 Z" fill="var(--paper)"/><path d="M22 14 L25 19 L19 19 Z" fill="var(--ochre)"/></svg>
+      <span><b>Pyramides</b><small data-i18n="brand_sub">Gîte · Auberge — Bab Boudir</small></span>
+    </a>
+    <nav class="nav" aria-label="Menu">
+      <a href="#auberge" data-i18n="nav_about">L'auberge</a>
+      <a href="#sejour" data-i18n="nav_stay">Séjour</a>
+      <a href="#alentours" data-i18n="nav_around">Alentours</a>
+      <a href="#avis" data-i18n="nav_reviews">Avis</a>
+      <a href="#reserver" data-i18n="nav_book">Réserver</a>
+    </nav>
+    <div class="langs" role="group" aria-label="Langue / Language / اللغة">
+      <button type="button" data-lang="fr" lang="fr" aria-pressed="true">FR</button>
+      <button type="button" data-lang="en" lang="en" aria-pressed="false">EN</button>
+      <button type="button" data-lang="ar" lang="ar" aria-pressed="false">عربي</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" aria-labelledby="hero-title">
+    <canvas id="ridges" aria-hidden="true"></canvas>
+    <div class="wrap">
+      <div class="hero-copy">
+        <span class="kicker" data-i18n="hero_kicker">Parc national de Tazekka · Province de Taza</span>
+        <h1 id="hero-title" data-i18n="hero_title">Une auberge au milieu des cèdres</h1>
+        <p class="lead" data-i18n="hero_lead">Chambres propres et chauffées, dîner maison et l'accueil de Si Chafik, à Bab Boudir, dans les montagnes du Moyen Atlas.</p>
+        <span class="rating"><span class="score">4,9</span><span class="stars" aria-hidden="true">★★★★★</span><span data-i18n="hero_rating">12 avis Google</span></span>
+        <div class="hero-actions">
+          <a class="btn btn-primary js-wa" href="https://wa.me/212702020391" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1 2.7.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.2-.3-.2-.5-.3Z"/></svg>
+            <span data-i18n="cta_whatsapp">Réserver sur WhatsApp</span>
+          </a>
+          <a class="btn btn-ghost" href="tel:+212702020391">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>
+            <span data-i18n="cta_call">Appeler</span>
+          </a>
+        </div>
+      </div>
+    </div>
+    <span class="coords">34.07° N · 4.12° W</span>
+  </section>
+
+  <section id="auberge" class="band band-paper" aria-labelledby="about-title">
+    <div class="wrap about">
+      <div>
+        <div class="sec-head">
+          <span class="kicker" data-i18n="about_kicker">L'auberge</span>
+          <h2 id="about-title" data-i18n="about_title">Le calme de la montagne, le confort d'un hôtel</h2>
+        </div>
+        <div class="prose">
+          <p data-i18n="about_p1">L'Auberge Pyramides se trouve au centre de Bab Boudir, petit village d'altitude entouré par la forêt de cèdres du parc national de Tazekka. On y vient pour respirer, marcher, voir la neige en hiver et dormir dans le silence.</p>
+          <p data-i18n="about_p2">Les chambres sont simples, chaleureuses et très propres. Certaines ont un petit balcon face à la montagne. Le soir, on vous prépare un dîner marocain fait maison, et le petit-déjeuner vous attend le matin.</p>
+          <div class="host">
+            <span class="mono" aria-hidden="true">C</span>
+            <div><b data-i18n="host_name">Si Chafik, votre hôte</b><span data-i18n="host_line">Les voyageurs parlent de lui dans presque chaque avis.</span></div>
+          </div>
+        </div>
+      </div>
+      <ul class="features">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 12h18v3a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5v-3Z"/><path d="M6 12V5a2 2 0 0 1 4 0"/></svg><div><b data-i18n="f1_t">Salle de bain privée</b><span data-i18n="f1_d">Eau chaude et serviettes fournies</span></div></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 2v20M4.9 4.9l14.2 14.2M2 12h20M4.9 19.1 19.1 4.9"/></svg><div><b data-i18n="f2_t">Climatisation réversible</b><span data-i18n="f2_d">Chaud en hiver, frais en été</span></div></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12.5a10 10 0 0 1 14 0M8.5 16a5 5 0 0 1 7 0M2 9a14 14 0 0 1 20 0"/><circle cx="12" cy="19.5" r="1" fill="currentColor"/></svg><div><b data-i18n="f3_t">Wi-Fi gratuit</b><span data-i18n="f3_d">Dans tout l'établissement</span></div></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M9 17V7h4a3 3 0 0 1 0 6H9"/></svg><div><b data-i18n="f4_t">Parking gratuit</b><span data-i18n="f4_d">Voitures, motos et vans</span></div></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 11h16a8 8 0 0 1-16 0Z"/><path d="M12 3v4M8 5v2M16 5v2"/></svg><div><b data-i18n="f5_t">Dîner et petit-déjeuner</b><span data-i18n="f5_d">Cuisine maison, sur demande</span></div></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><circle cx="12" cy="13" r="4.5"/><path d="M8 6h.01M11 6h.01"/></svg><div><b data-i18n="f6_t">Lessive</b><span data-i18n="f6_d">Possible pendant votre séjour</span></div></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m2 20 7-12 4 6 3-4 6 10Z"/></svg><div><b data-i18n="f7_t">Vue sur la montagne</b><span data-i18n="f7_d">Petits balcons dans certaines chambres</span></div></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/></svg><div><b data-i18n="f8_t">Calme et sécurisé</b><span data-i18n="f8_d">Idéal pour se reposer</span></div></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="sejour" class="band" aria-labelledby="stay-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker" data-i18n="stay_kicker">Séjourner</span>
+        <h2 id="stay-title" data-i18n="stay_title">Pour une nuit d'étape ou une semaine au vert</h2>
+        <p data-i18n="stay_lead">Randonneurs, familles, motards et voyageurs en van : chacun trouve sa place. Écrivez-nous pour connaître les disponibilités et les tarifs du moment.</p>
+      </div>
+      <div class="stay">
+        <article><span class="tag" data-i18n="s1_tag">Solo & couples</span><h3 data-i18n="s1_t">Chambres cosy</h3><p data-i18n="s1_d">Petites mais très confortables, avec salle de bain privée. Les chambres à balcon donnent sur la montagne.</p></article>
+        <article><span class="tag" data-i18n="s2_tag">Familles & amis</span><h3 data-i18n="s2_t">Chambres spacieuses</h3><p data-i18n="s2_d">Des chambres plus grandes avec lits confortables, pour voyager ensemble sans se serrer.</p></article>
+        <article><span class="tag" data-i18n="s3_tag">Groupes</span><h3 data-i18n="s3_t">Le gîte entier</h3><p data-i18n="s3_d">Associations, clubs de randonnée ou sorties en moto : réservez l'auberge pour votre groupe, repas compris.</p></article>
+      </div>
+      <div class="season">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 2v20M3.3 7l17.4 10M3.3 17 20.7 7M9 3.5l3 2 3-2M9 20.5l3-2 3 2"/></svg>
+        <div><b data-i18n="season_t">L'hiver à Bab Boudir</b><p data-i18n="season_d">Il fait très froid et il neige souvent de décembre à février. Les chambres sont chauffées : venez pour la neige, restez au chaud.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="alentours" class="band band-forest" aria-labelledby="around-title">
+    <div class="wrap around">
+      <div class="altitude">
+        <span class="kicker" data-i18n="around_kicker">Alentours</span>
+        <h2 id="around-title" style="font-size: var(--step-3)" data-i18n="around_title">Au cœur du parc national de Tazekka</h2>
+        <span class="big">≈ 1 500 m</span>
+        <p data-i18n="around_lead">Forêt de cèdres, cascades, grottes et sentiers de randonnée. Bab Boudir est un point de départ idéal pour découvrir le parc et la région de Taza.</p>
+      </div>
+      <ul class="trail">
+        <li><b data-i18n="p1">Cascade de Ras El Ma</b><span data-i18n="p1_d">Point d'eau et balade</span><time data-i18n="min24">24 min</time></li>
+        <li><b data-i18n="p2">Jbel Tazekka</b><span data-i18n="p2_d">Sommet et forêt de cèdres</span><time data-i18n="min40">40 min</time></li>
+        <li><b data-i18n="p3">Taza-Haut et sa Grande Mosquée</b><span data-i18n="p3_d">Médina historique</span><time data-i18n="min42">42 min</time></li>
+        <li><b data-i18n="p4">Aéroport Fès-Saïss</b><span data-i18n="p4_d">Arrivée en avion</span><time data-i18n="h210">2 h 10</time></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="avis" class="band band-paper" aria-labelledby="reviews-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker" data-i18n="rev_kicker">Avis des voyageurs</span>
+        <h2 id="reviews-title" data-i18n="rev_title">4,9 sur 5, et souvent le même prénom : Chafik</h2>
+      </div>
+      <div class="reviews">
+        <figure><blockquote data-i18n="r1">« Superbe hôtel ! Un accueil chaleureux alors que nous arrivions à 22 h sans réserver. Chafik nous a préparé un dîner au top, chambres propres et spacieuses, lits confortables, eau chaude. »</blockquote><figcaption><span data-i18n="r1_m">Motards basques · Google</span><span class="stars" aria-label="5/5">★★★★★</span></figcaption></figure>
+        <figure><blockquote data-i18n="r2">« Une auberge dans le parc naturel qui a été pour nous comme un 5 étoiles. Chambres propres et spacieuses, climatisation, eau chaude, serviettes. Le dîner et le petit-déjeuner étaient délicieux. »</blockquote><figcaption><span data-i18n="r2_m">Voyageurs · Google</span><span class="stars" aria-label="5/5">★★★★★</span></figcaption></figure>
+        <figure><blockquote data-i18n="r3">« Chambres petites mais très confortables et accueillantes. Certaines ont un petit balcon avec vue sur la montagne. Je recommande vivement. »</blockquote><figcaption><span data-i18n="r3_m">Couple en vacances · Google</span><span class="stars" aria-label="5/5">★★★★★</span></figcaption></figure>
+        <figure><blockquote data-i18n="r4">« Parfait pour se détendre. Il fait très froid en hiver mais les chambres ont des climatiseurs pour se réchauffer. Tout est propre, merci à Chafik. »</blockquote><figcaption><span data-i18n="r4_m">Voyageur · Google</span><span class="stars" aria-label="5/5">★★★★★</span></figcaption></figure>
+      </div>
+      <p class="review-source"><a class="text-link" href="https://www.google.com/search?q=AUBERGE+PYRAMIDES+BAB+BOUDIR" target="_blank" rel="noopener" data-i18n="rev_all">Lire tous les avis sur Google</a></p>
+    </div>
+  </section>
+
+  <section id="reserver" class="band" aria-labelledby="book-title">
+    <div class="wrap book">
+      <div>
+        <div class="sec-head" style="margin-bottom: 0">
+          <span class="kicker" data-i18n="book_kicker">Réserver</span>
+          <h2 id="book-title" data-i18n="book_title">Demandez vos dates</h2>
+          <p data-i18n="book_lead">Remplissez le formulaire : votre demande s'ouvre dans WhatsApp, prête à envoyer. Vous pouvez aussi nous appeler directement.</p>
+        </div>
+        <ul class="contact-list">
+          <li><span class="lbl" data-i18n="c_phone">Téléphone / WhatsApp</span><span class="val"><a class="phone" href="tel:+212702020391">+212 7 02 02 03 91</a><button type="button" class="chip-btn" id="copy-phone" data-i18n="copy">Copier</button></span></li>
+          <li><span class="lbl" data-i18n="c_addr">Adresse</span><span class="val" data-i18n="addr">Centre de la commune de Bab Boudir, province de Taza, Maroc</span></li>
+          <li><span class="lbl" data-i18n="c_find">Itinéraire</span><span class="val"><a class="text-link" href="https://www.google.com/maps/dir/?api=1&amp;destination=AUBERGE+PYRAMIDES+BAB+BOUDIR" target="_blank" rel="noopener" data-i18n="directions">Ouvrir dans Google Maps</a></span></li>
+          <li><span class="lbl">Instagram</span><span class="val"><a class="text-link" href="https://www.instagram.com/hotel_pyramides/" target="_blank" rel="noopener">@hotel_pyramides</a></span></li>
+        </ul>
+      </div>
+      <form class="card" id="book-form" novalidate>
+        <label for="f-name"><span data-i18n="l_name">Votre nom</span><input id="f-name" name="name" autocomplete="name" required></label>
+        <div class="row">
+          <label for="f-in"><span data-i18n="l_in">Arrivée</span><input id="f-in" name="in" type="date" required></label>
+          <label for="f-out"><span data-i18n="l_out">Départ</span><input id="f-out" name="out" type="date" required></label>
+        </div>
+        <div class="row">
+          <label for="f-guests"><span data-i18n="l_guests">Personnes</span><select id="f-guests" name="guests"></select></label>
+          <label for="f-meals"><span data-i18n="l_meals">Repas</span>
+            <select id="f-meals" name="meals">
+              <option value="none" data-i18n="m_none">Sans repas</option>
+              <option value="bb" data-i18n="m_bb">Petit-déjeuner</option>
+              <option value="hb" data-i18n="m_hb">Dîner + petit-déjeuner</option>
+            </select>
+          </label>
+        </div>
+        <label for="f-msg"><span data-i18n="l_msg">Message (facultatif)</span><textarea id="f-msg" name="msg"></textarea></label>
+        <p class="form-error" id="form-error" hidden></p>
+        <button class="btn btn-primary" type="submit" data-i18n="send">Envoyer sur WhatsApp</button>
+        <a class="text-link" id="wa-fallback" href="#" target="_blank" rel="noopener" hidden data-i18n="wa_fallback">WhatsApp ne s'est pas ouvert ? Touchez ici.</a>
+        <p class="form-note" data-i18n="form_note">Nous répondons en arabe, français ou anglais.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="year">2026</span> Auberge Pyramides Bab Boudir</span>
+    <span data-i18n="foot">Gîte · Auberge — Parc national de Tazekka, Taza</span>
+  </div>
+</footer>
+
+<a class="fab js-wa" href="https://wa.me/212702020391" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1 2.7.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.2-.3-.2-.5-.3Z"/></svg>
+</a>
+
+<script>
+(function () {
+  var PHONE = "212702020391";
+
+  var T = {
+    fr: {
+      _title: "Auberge Pyramides Bab Boudir · Gîte au parc national de Tazekka",
+      brand_sub: "Gîte · Auberge — Bab Boudir",
+      nav_about: "L'auberge", nav_stay: "Séjour", nav_around: "Alentours", nav_reviews: "Avis", nav_book: "Réserver",
+      hero_kicker: "Parc national de Tazekka · Province de Taza",
+      hero_title: "Une auberge au milieu des cèdres",
+      hero_lead: "Chambres propres et chauffées, dîner maison et l'accueil de Si Chafik, à Bab Boudir, dans les montagnes du Moyen Atlas.",
+      hero_rating: "12 avis Google", score: "4,9",
+      cta_whatsapp: "Réserver sur WhatsApp", cta_call: "Appeler",
+      about_kicker: "L'auberge",
+      about_title: "Le calme de la montagne, le confort d'un hôtel",
+      about_p1: "L'Auberge Pyramides se trouve au centre de Bab Boudir, petit village d'altitude entouré par la forêt de cèdres du parc national de Tazekka. On y vient pour respirer, marcher, voir la neige en hiver et dormir dans le silence.",
+      about_p2: "Les chambres sont simples, chaleureuses et très propres. Certaines ont un petit balcon face à la montagne. Le soir, on vous prépare un dîner marocain fait maison, et le petit-déjeuner vous attend le matin.",
+      host_name: "Si Chafik, votre hôte", host_line: "Les voyageurs parlent de lui dans presque chaque avis.",
+      f1_t: "Salle de bain privée", f1_d: "Eau chaude et serviettes fournies",
+      f2_t: "Climatisation réversible", f2_d: "Chaud en hiver, frais en été",
+      f3_t: "Wi-Fi gratuit", f3_d: "Dans tout l'établissement",
+      f4_t: "Parking gratuit", f4_d: "Voitures, motos et vans",
+      f5_t: "Dîner et petit-déjeuner", f5_d: "Cuisine maison, sur demande",
+      f6_t: "Lessive", f6_d: "Possible pendant votre séjour",
+      f7_t: "Vue sur la montagne", f7_d: "Petits balcons dans certaines chambres",
+      f8_t: "Calme et sécurisé", f8_d: "Idéal pour se reposer",
+      stay_kicker: "Séjourner",
+      stay_title: "Pour une nuit d'étape ou une semaine au vert",
+      stay_lead: "Randonneurs, familles, motards et voyageurs en van : chacun trouve sa place. Écrivez-nous pour connaître les disponibilités et les tarifs du moment.",
+      s1_tag: "Solo & couples", s1_t: "Chambres cosy", s1_d: "Petites mais très confortables, avec salle de bain privée. Les chambres à balcon donnent sur la montagne.",
+      s2_tag: "Familles & amis", s2_t: "Chambres spacieuses", s2_d: "Des chambres plus grandes avec lits confortables, pour voyager ensemble sans se serrer.",
+      s3_tag: "Groupes", s3_t: "Le gîte entier", s3_d: "Associations, clubs de randonnée ou sorties en moto : réservez l'auberge pour votre groupe, repas compris.",
+      season_t: "L'hiver à Bab Boudir", season_d: "Il fait très froid et il neige souvent de décembre à février. Les chambres sont chauffées : venez pour la neige, restez au chaud.",
+      around_kicker: "Alentours", around_title: "Au cœur du parc national de Tazekka",
+      around_lead: "Forêt de cèdres, cascades, grottes et sentiers de randonnée. Bab Boudir est un point de départ idéal pour découvrir le parc et la région de Taza.",
+      p1: "Cascade de Ras El Ma", p1_d: "Point d'eau et balade",
+      p2: "Jbel Tazekka", p2_d: "Sommet et forêt de cèdres",
+      p3: "Taza-Haut et sa Grande Mosquée", p3_d: "Médina historique",
+      p4: "Aéroport Fès-Saïss", p4_d: "Arrivée en avion",
+      min24: "24 min", min40: "40 min", min42: "42 min", h210: "2 h 10",
+      rev_kicker: "Avis des voyageurs", rev_title: "4,9 sur 5, et souvent le même prénom : Chafik",
+      r1: "« Superbe hôtel ! Un accueil chaleureux alors que nous arrivions à 22 h sans réserver. Chafik nous a préparé un dîner au top, chambres propres et spacieuses, lits confortables, eau chaude. »",
+      r1_m: "Motards basques · Google",
+      r2: "« Une auberge dans le parc naturel qui a été pour nous comme un 5 étoiles. Chambres propres et spacieuses, climatisation, eau chaude, serviettes. Le dîner et le petit-déjeuner étaient délicieux. »",
+      r2_m: "Voyageurs · Google",
+      r3: "« Chambres petites mais très confortables et accueillantes. Certaines ont un petit balcon avec vue sur la montagne. Je recommande vivement. »",
+      r3_m: "Couple en vacances · Google",
+      r4: "« Parfait pour se détendre. Il fait très froid en hiver mais les chambres ont des climatiseurs pour se réchauffer. Tout est propre, merci à Chafik. »",
+      r4_m: "Voyageur · Google",
+      rev_all: "Lire tous les avis sur Google",
+      book_kicker: "Réserver", book_title: "Demandez vos dates",
+      book_lead: "Remplissez le formulaire : votre demande s'ouvre dans WhatsApp, prête à envoyer. Vous pouvez aussi nous appeler directement.",
+      c_phone: "Téléphone / WhatsApp", c_addr: "Adresse", c_find: "Itinéraire",
+      addr: "Centre de la commune de Bab Boudir, province de Taza, Maroc",
+      directions: "Ouvrir dans Google Maps", copy: "Copier", copied: "Copié",
+      l_name: "Votre nom", l_in: "Arrivée", l_out: "Départ", l_guests: "Personnes", l_meals: "Repas", l_msg: "Message (facultatif)",
+      m_none: "Sans repas", m_bb: "Petit-déjeuner", m_hb: "Dîner + petit-déjeuner",
+      send: "Envoyer sur WhatsApp", wa_fallback: "WhatsApp ne s'est pas ouvert ? Touchez ici.",
+      form_note: "Nous répondons en arabe, français ou anglais.",
+      err_name: "Indiquez votre nom.", err_dates: "Choisissez une date d'arrivée et une date de départ.", err_order: "La date de départ doit être après la date d'arrivée.",
+      guest1: "1 personne", guestN: "{n} personnes", guestMax: "Plus de 10",
+      wa_hello: "Bonjour, je souhaite réserver à l'Auberge Pyramides Bab Boudir.",
+      wa_name: "Nom", wa_in: "Arrivée", wa_out: "Départ", wa_guests: "Personnes", wa_meals: "Repas", wa_msg: "Message",
+      foot: "Gîte · Auberge — Parc national de Tazekka, Taza"
+    },
+    en: {
+      _title: "Auberge Pyramides Bab Boudir · Guesthouse in Tazekka National Park",
+      brand_sub: "Guesthouse — Bab Boudir",
+      nav_about: "The auberge", nav_stay: "Stay", nav_around: "Around", nav_reviews: "Reviews", nav_book: "Book",
+      hero_kicker: "Tazekka National Park · Taza Province",
+      hero_title: "A mountain guesthouse among the cedars",
+      hero_lead: "Clean, heated rooms, home-cooked dinners and a warm welcome from Si Chafik, in Bab Boudir in the Middle Atlas mountains.",
+      hero_rating: "12 Google reviews", score: "4.9",
+      cta_whatsapp: "Book on WhatsApp", cta_call: "Call us",
+      about_kicker: "The auberge",
+      about_title: "Mountain quiet with hotel comfort",
+      about_p1: "Auberge Pyramides sits in the centre of Bab Boudir, a small high-altitude village surrounded by the cedar forest of Tazekka National Park. People come here to breathe, hike, see snow in winter and sleep in total silence.",
+      about_p2: "The rooms are simple, cosy and spotless. Some have a small balcony facing the mountains. In the evening we cook you a home-made Moroccan dinner, and breakfast is ready in the morning.",
+      host_name: "Si Chafik, your host", host_line: "Guests mention him in almost every review.",
+      f1_t: "Private bathroom", f1_d: "Hot water and towels provided",
+      f2_t: "Heating & air conditioning", f2_d: "Warm in winter, cool in summer",
+      f3_t: "Free Wi-Fi", f3_d: "Throughout the property",
+      f4_t: "Free parking", f4_d: "Cars, motorbikes and vans",
+      f5_t: "Dinner & breakfast", f5_d: "Home cooking, on request",
+      f6_t: "Laundry", f6_d: "Available during your stay",
+      f7_t: "Mountain views", f7_d: "Small balconies in some rooms",
+      f8_t: "Quiet & secure", f8_d: "Made for resting",
+      stay_kicker: "Stay",
+      stay_title: "For one night on the road or a week in nature",
+      stay_lead: "Hikers, families, bikers and van travellers are all welcome. Message us for current availability and prices.",
+      s1_tag: "Solo & couples", s1_t: "Cosy rooms", s1_d: "Small but very comfortable, with a private bathroom. Balcony rooms look out over the mountains.",
+      s2_tag: "Families & friends", s2_t: "Spacious rooms", s2_d: "Larger rooms with comfortable beds, so you can travel together without squeezing in.",
+      s3_tag: "Groups", s3_t: "The whole gîte", s3_d: "Hiking clubs, associations or motorbike tours: book the auberge for your group, meals included.",
+      season_t: "Winter in Bab Boudir", season_d: "It gets very cold and often snows from December to February. The rooms are heated, so come for the snow and stay warm.",
+      around_kicker: "Around", around_title: "In the heart of Tazekka National Park",
+      around_lead: "Cedar forest, waterfalls, caves and hiking trails. Bab Boudir is the ideal base to explore the park and the Taza region.",
+      p1: "Ras El Ma Waterfall", p1_d: "Swimming spot and walk",
+      p2: "Jbel Tazekka", p2_d: "Summit and cedar forest",
+      p3: "Taza Haut & Great Mosque", p3_d: "Historic medina",
+      p4: "Fès-Saïss Airport", p4_d: "Arriving by plane",
+      min24: "24 min", min40: "40 min", min42: "42 min", h210: "2 h 10",
+      rev_kicker: "Guest reviews", rev_title: "4.9 out of 5, and one name keeps coming up: Chafik",
+      r1: "“Superb hotel! A warm welcome even though we turned up at 10 pm without a booking. Chafik made us a fantastic dinner, the rooms were clean and spacious, the beds comfortable, and there was hot water.”",
+      r1_m: "Basque bikers · Google",
+      r2: "“A guesthouse inside the natural park that felt like a 5-star hotel to us. Clean, spacious rooms with air conditioning, hot water and towels. Dinner and breakfast were delicious.”",
+      r2_m: "Travellers · Google",
+      r3: "“Small but very comfortable and cosy rooms. Some have a little balcony with mountain views. Highly recommended.”",
+      r3_m: "Couple on holiday · Google",
+      r4: "“Perfect for relaxing. It's very cold in winter but the rooms have heating units to keep warm. Everything is clean, thanks to Chafik.”",
+      r4_m: "Traveller · Google",
+      rev_all: "Read all reviews on Google",
+      book_kicker: "Book", book_title: "Ask for your dates",
+      book_lead: "Fill in the form and your request opens in WhatsApp, ready to send. You can also call us directly.",
+      c_phone: "Phone / WhatsApp", c_addr: "Address", c_find: "Directions",
+      addr: "Centre of Bab Boudir commune, Taza Province, Morocco",
+      directions: "Open in Google Maps", copy: "Copy", copied: "Copied",
+      l_name: "Your name", l_in: "Check-in", l_out: "Check-out", l_guests: "Guests", l_meals: "Meals", l_msg: "Message (optional)",
+      m_none: "No meals", m_bb: "Breakfast", m_hb: "Dinner + breakfast",
+      send: "Send on WhatsApp", wa_fallback: "WhatsApp didn't open? Tap here.",
+      form_note: "We reply in Arabic, French or English.",
+      err_name: "Please enter your name.", err_dates: "Choose a check-in and a check-out date.", err_order: "Check-out must be after check-in.",
+      guest1: "1 guest", guestN: "{n} guests", guestMax: "More than 10",
+      wa_hello: "Hello, I would like to book a stay at Auberge Pyramides Bab Boudir.",
+      wa_name: "Name", wa_in: "Check-in", wa_out: "Check-out", wa_guests: "Guests", wa_meals: "Meals", wa_msg: "Message",
+      foot: "Guesthouse — Tazekka National Park, Taza"
+    },
+    ar: {
+      _title: "نزل بيراميد باب بودير · مأوى في المنتزه الوطني لتازكة",
+      brand_sub: "مأوى · نزل — باب بودير",
+      nav_about: "النزل", nav_stay: "الإقامة", nav_around: "المحيط", nav_reviews: "الآراء", nav_book: "احجز",
+      hero_kicker: "المنتزه الوطني لتازكة · إقليم تازة",
+      hero_title: "نُزُل جبلي وسط غابة الأرز",
+      hero_lead: "غرف نظيفة ومدفأة، عشاء منزلي، وترحيب حار من السي شفيق، في باب بودير بجبال الأطلس المتوسط.",
+      hero_rating: "12 تقييمًا على Google", score: "4.9",
+      cta_whatsapp: "احجز عبر واتساب", cta_call: "اتصل بنا",
+      about_kicker: "النزل",
+      about_title: "هدوء الجبل وراحة الفندق",
+      about_p1: "يقع نزل بيراميد في مركز باب بودير، قرية صغيرة في المرتفعات تحيط بها غابة الأرز في المنتزه الوطني لتازكة. يأتيها الزوار للاستجمام والمشي ورؤية الثلج في الشتاء والنوم في هدوء تام.",
+      about_p2: "الغرف بسيطة ودافئة ونظيفة جدًا، وبعضها له شرفة صغيرة تطل على الجبل. في المساء نحضّر لكم عشاءً مغربيًا منزليًا، ويكون الفطور جاهزًا في الصباح.",
+      host_name: "السي شفيق، مضيفكم", host_line: "يذكره الضيوف في كل تقييم تقريبًا.",
+      f1_t: "حمّام خاص", f1_d: "ماء ساخن ومناشف متوفرة",
+      f2_t: "تدفئة وتكييف", f2_d: "دافئ في الشتاء، منعش في الصيف",
+      f3_t: "واي فاي مجاني", f3_d: "في جميع أرجاء النزل",
+      f4_t: "موقف سيارات مجاني", f4_d: "للسيارات والدراجات النارية والشاحنات الصغيرة",
+      f5_t: "العشاء والفطور", f5_d: "طبخ منزلي عند الطلب",
+      f6_t: "غسل الملابس", f6_d: "متاح خلال إقامتكم",
+      f7_t: "إطلالة على الجبل", f7_d: "شرفات صغيرة في بعض الغرف",
+      f8_t: "هادئ وآمن", f8_d: "مثالي للراحة",
+      stay_kicker: "الإقامة",
+      stay_title: "لليلة عابرة أو لأسبوع في الطبيعة",
+      stay_lead: "عشاق المشي، العائلات، راكبو الدراجات النارية والمسافرون بالشاحنات المجهزة: الجميع مرحب به. راسلونا لمعرفة الأماكن المتاحة والأسعار الحالية.",
+      s1_tag: "فرادى وأزواج", s1_t: "غرف دافئة", s1_d: "صغيرة لكنها مريحة جدًا، مع حمّام خاص. الغرف ذات الشرفة تطل على الجبل.",
+      s2_tag: "عائلات وأصدقاء", s2_t: "غرف واسعة", s2_d: "غرف أكبر بأسرّة مريحة، لتسافروا معًا براحة.",
+      s3_tag: "مجموعات", s3_t: "النزل بأكمله", s3_d: "جمعيات، نوادي المشي أو رحلات الدراجات النارية: احجزوا النزل لمجموعتكم مع الوجبات.",
+      season_t: "الشتاء في باب بودير", season_d: "يكون الجو باردًا جدًا ويتساقط الثلج غالبًا من دجنبر إلى فبراير. الغرف مدفأة: تعالوا من أجل الثلج وابقوا في الدفء.",
+      around_kicker: "المحيط", around_title: "في قلب المنتزه الوطني لتازكة",
+      around_lead: "غابة أرز، شلالات، كهوف ومسارات للمشي. باب بودير نقطة انطلاق مثالية لاكتشاف المنتزه ومنطقة تازة.",
+      p1: "شلال رأس الماء", p1_d: "منبع ماء ونزهة",
+      p2: "جبل تازكة", p2_d: "القمة وغابة الأرز",
+      p3: "تازة العليا والمسجد الأعظم", p3_d: "المدينة العتيقة",
+      p4: "مطار فاس سايس", p4_d: "الوصول بالطائرة",
+      min24: "24 دقيقة", min40: "40 دقيقة", min42: "42 دقيقة", h210: "ساعتان و10 دقائق",
+      rev_kicker: "آراء الضيوف", rev_title: "4.9 من 5، واسم واحد يتكرر: شفيق",
+      r1: "«فندق رائع! استقبال حار رغم وصولنا في العاشرة ليلًا دون حجز. حضّر لنا شفيق عشاءً ممتازًا، الغرف نظيفة وواسعة، الأسرّة مريحة والماء ساخن.»",
+      r1_m: "راكبو دراجات من إقليم الباسك · Google",
+      r2: "«نزل داخل المنتزه الطبيعي كان بالنسبة لنا كفندق خمس نجوم. غرف نظيفة وواسعة بها تكييف وماء ساخن ومناشف. العشاء والفطور كانا لذيذين.»",
+      r2_m: "مسافرون · Google",
+      r3: "«غرف صغيرة لكنها مريحة ودافئة جدًا، وبعضها له شرفة صغيرة تطل على الجبل. أنصح به بشدة.»",
+      r3_m: "زوجان في عطلة · Google",
+      r4: "«مثالي للاسترخاء. الجو بارد جدًا في الشتاء لكن الغرف مجهزة بمكيفات للتدفئة. كل شيء نظيف، شكرًا لشفيق.»",
+      r4_m: "مسافر · Google",
+      rev_all: "اقرأ جميع التقييمات على Google",
+      book_kicker: "احجز", book_title: "اطلبوا تواريخكم",
+      book_lead: "املؤوا الاستمارة وسيُفتح طلبكم في واتساب جاهزًا للإرسال. يمكنكم أيضًا الاتصال بنا مباشرة.",
+      c_phone: "الهاتف / واتساب", c_addr: "العنوان", c_find: "الاتجاهات",
+      addr: "مركز جماعة باب بودير، إقليم تازة، المغرب",
+      directions: "افتح في خرائط Google", copy: "نسخ", copied: "تم النسخ",
+      l_name: "الاسم", l_in: "تاريخ الوصول", l_out: "تاريخ المغادرة", l_guests: "عدد الأشخاص", l_meals: "الوجبات", l_msg: "رسالة (اختياري)",
+      m_none: "بدون وجبات", m_bb: "الفطور", m_hb: "العشاء + الفطور",
+      send: "إرسال عبر واتساب", wa_fallback: "لم يُفتح واتساب؟ اضغط هنا.",
+      form_note: "نجيب بالعربية والفرنسية والإنجليزية.",
+      err_name: "يرجى كتابة الاسم.", err_dates: "اختاروا تاريخ الوصول وتاريخ المغادرة.", err_order: "يجب أن يكون تاريخ المغادرة بعد تاريخ الوصول.",
+      guest1: "شخص واحد", guestN: "{n} أشخاص", guestMax: "أكثر من 10",
+      wa_hello: "السلام عليكم، أرغب في الحجز في نزل بيراميد باب بودير.",
+      wa_name: "الاسم", wa_in: "الوصول", wa_out: "المغادرة", wa_guests: "عدد الأشخاص", wa_meals: "الوجبات", wa_msg: "رسالة",
+      foot: "مأوى · نزل — المنتزه الوطني لتازكة، تازة"
+    }
+  };
+
+  var current = "fr";
+  function store(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+  function load(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
+
+  function fillGuests(d) {
+    var sel = document.getElementById("f-guests");
+    var keep = sel.value || "2";
+    sel.innerHTML = "";
+    for (var n = 1; n <= 11; n++) {
+      var o = document.createElement("option");
+      o.value = String(n);
+      o.textContent = n === 1 ? d.guest1 : n === 11 ? d.guestMax : d.guestN.replace("{n}", n);
+      sel.appendChild(o);
+    }
+    sel.value = keep;
+  }
+
+  function setLang(lang) {
+    if (!T[lang]) lang = "fr";
+    current = lang;
+    var d = T[lang];
+    var root = document.documentElement;
+    root.lang = lang;
+    root.dir = lang === "ar" ? "rtl" : "ltr";
+    document.title = d._title;
+    document.querySelectorAll("[data-i18n]").forEach(function (el) {
+      var v = d[el.getAttribute("data-i18n")];
+      if (v != null) el.textContent = v;
+    });
+    document.querySelector(".rating .score").textContent = d.score;
+    document.querySelectorAll(".langs button").forEach(function (b) {
+      b.setAttribute("aria-pressed", b.getAttribute("data-lang") === lang ? "true" : "false");
+    });
+    var waText = encodeURIComponent(d.wa_hello);
+    document.querySelectorAll(".js-wa").forEach(function (a) { a.href = "https://wa.me/" + PHONE + "?text=" + waText; });
+    fillGuests(d);
+    document.getElementById("form-error").hidden = true;
+    store("ap-lang", lang);
+  }
+
+  document.querySelectorAll(".langs button").forEach(function (b) {
+    b.addEventListener("click", function () { setLang(b.getAttribute("data-lang")); });
+  });
+
+  var params = new URLSearchParams(location.search);
+  var initial = params.get("lang") || load("ap-lang") || (navigator.language || "fr").slice(0, 2);
+  setLang(T[initial] ? initial : "fr");
+
+  document.getElementById("year").textContent = new Date().getFullYear();
+
+  // Dates: default to tomorrow → day after, and keep check-out after check-in
+  function iso(dt) { return dt.toISOString().slice(0, 10); }
+  var fin = document.getElementById("f-in"), fout = document.getElementById("f-out");
+  var today = new Date();
+  fin.min = iso(today);
+  fout.min = iso(new Date(today.getTime() + 864e5));
+  fin.addEventListener("change", function () {
+    if (!fin.value) return;
+    var next = new Date(fin.value + "T12:00:00");
+    next.setDate(next.getDate() + 1);
+    fout.min = iso(next);
+    if (!fout.value || fout.value <= fin.value) fout.value = iso(next);
+  });
+
+  // Booking form → WhatsApp message
+  var form = document.getElementById("book-form");
+  var errEl = document.getElementById("form-error");
+  var fallback = document.getElementById("wa-fallback");
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var d = T[current];
+    var name = document.getElementById("f-name").value.trim();
+    var err = !name ? d.err_name : (!fin.value || !fout.value) ? d.err_dates : (fout.value <= fin.value) ? d.err_order : "";
+    if (err) { errEl.textContent = err; errEl.hidden = false; return; }
+    errEl.hidden = true;
+    var guestsSel = document.getElementById("f-guests"), mealsSel = document.getElementById("f-meals");
+    var lines = [
+      d.wa_hello, "",
+      d.wa_name + ": " + name,
+      d.wa_in + ": " + fin.value,
+      d.wa_out + ": " + fout.value,
+      d.wa_guests + ": " + guestsSel.options[guestsSel.selectedIndex].text,
+      d.wa_meals + ": " + mealsSel.options[mealsSel.selectedIndex].text
+    ];
+    var msg = document.getElementById("f-msg").value.trim();
+    if (msg) lines.push(d.wa_msg + ": " + msg);
+    var url = "https://wa.me/" + PHONE + "?text=" + encodeURIComponent(lines.join("\n"));
+    fallback.href = url;
+    fallback.hidden = false;
+    var w = window.open(url, "_blank", "noopener");
+    if (!w) fallback.focus();
+  });
+
+  // Copy phone number
+  var copyBtn = document.getElementById("copy-phone");
+  copyBtn.addEventListener("click", function () {
+    var num = "+212702020391";
+    function done() {
+      copyBtn.textContent = T[current].copied;
+      setTimeout(function () { copyBtn.textContent = T[current].copy; }, 1800);
+    }
+    function selectFallback() {
+      var r = document.createRange();
+      r.selectNodeContents(document.querySelector(".contact-list .phone"));
+      var s = window.getSelection(); s.removeAllRanges(); s.addRange(r);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(num).then(done, selectFallback);
+    } else { selectFallback(); }
+  });
+
+  // Hero: layered Middle Atlas ridges with cedar silhouettes
+  var canvas = document.getElementById("ridges");
+  var ctx = canvas.getContext("2d");
+  function css(name) { return getComputedStyle(document.documentElement).getPropertyValue(name).trim(); }
+  function rand(seed) { return function () { seed = (seed * 16807) % 2147483647; return (seed - 1) / 2147483646; }; }
+  function draw() {
+    var w = canvas.clientWidth, h = canvas.clientHeight;
+    if (!w || !h) return;
+    var dpr = Math.min(window.devicePixelRatio || 1, 2);
+    canvas.width = Math.round(w * dpr); canvas.height = Math.round(h * dpr);
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    var sky = ctx.createLinearGradient(0, 0, 0, h);
+    sky.addColorStop(0, css("--sky-top")); sky.addColorStop(.75, css("--sky-low"));
+    ctx.fillStyle = sky; ctx.fillRect(0, 0, w, h);
+    var rtl = document.documentElement.dir === "rtl";
+    var sx = rtl ? w * .2 : w * .8;
+    ctx.fillStyle = css("--sun"); ctx.globalAlpha = .9;
+    ctx.beginPath(); ctx.arc(sx, h * .26, Math.max(26, Math.min(w, h) * .07), 0, Math.PI * 2); ctx.fill();
+    ctx.globalAlpha = 1;
+    var layers = [
+      { c: "--ridge-far", base: .52, amp: .12, trees: 0, seed: 11 },
+      { c: "--ridge-mid", base: .64, amp: .10, trees: .5, seed: 23 },
+      { c: "--ridge-near", base: .76, amp: .08, trees: 1, seed: 37 },
+      { c: "--ridge-front", base: .88, amp: .06, trees: 1.6, seed: 53 }
+    ];
+    layers.forEach(function (L, i) {
+      var r = rand(L.seed), pts = [], step = Math.max(14, w / 70);
+      var p1 = r() * 6, p2 = r() * 6;
+      for (var x = -step; x <= w + step; x += step) {
+        var t = x / w;
+        var y = h * (L.base - L.amp * (.55 * Math.sin(t * 3.2 + p1) + .3 * Math.sin(t * 7.5 + p2) + .15 * (r() - .5)));
+        pts.push([x, y]);
+      }
+      ctx.fillStyle = css(L.c);
+      ctx.beginPath(); ctx.moveTo(-step, h);
+      pts.forEach(function (p) { ctx.lineTo(p[0], p[1]); });
+      ctx.lineTo(w + step, h); ctx.closePath(); ctx.fill();
+      if (L.trees) {
+        var count = Math.round(w / (34 / L.trees));
+        for (var k = 0; k < count; k++) {
+          var tx = r() * w;
+          var idx = Math.min(pts.length - 1, Math.max(0, Math.round((tx + step) / step)));
+          var ty = pts[idx][1] + 3;
+          var th = (10 + r() * 14) * L.trees * (w < 600 ? .75 : 1);
+          cedar(tx, ty, th);
+        }
+      }
+      if (i < 3) {
+        var mist = ctx.createLinearGradient(0, h * (L.base - .02), 0, h * (L.base + .14));
+        mist.addColorStop(0, "rgba(255,255,255,0)");
+        mist.addColorStop(1, css("--sky-low"));
+        ctx.globalAlpha = .28; ctx.fillStyle = mist; ctx.fillRect(0, h * (L.base - .02), w, h * .16); ctx.globalAlpha = 1;
+      }
+    });
+  }
+  function cedar(x, y, hgt) {
+    var tiers = 3, wdt = hgt * .9;
+    ctx.beginPath();
+    for (var i = 0; i < tiers; i++) {
+      var top = y - hgt * (1 - i * .28), half = wdt * (.32 + i * .17) / 2, bot = y - hgt * (.55 - i * .27);
+      ctx.moveTo(x, top); ctx.lineTo(x - half, bot); ctx.lineTo(x + half, bot); ctx.closePath();
+    }
+    ctx.rect(x - hgt * .03, y - hgt * .2, hgt * .06, hgt * .22);
+    ctx.fill();
+  }
+  var raf;
+  function redraw() { cancelAnimationFrame(raf); raf = requestAnimationFrame(draw); }
+  window.addEventListener("resize", redraw);
+  if (window.matchMedia) {
+    var mq = window.matchMedia("(prefers-color-scheme: dark)");
+    if (mq.addEventListener) mq.addEventListener("change", redraw);
+  }
+  new MutationObserver(redraw).observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme", "dir"] });
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(redraw);
+  draw();
+})();
+</script>
+</body>
+</html>
